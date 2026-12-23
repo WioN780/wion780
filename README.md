@@ -14,7 +14,11 @@
 
 <p align="center">
   <a href="https://github.com/WioN780">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=WioN780&theme=gruvbox&bg_color=1d2021&color=fe8019&line=b8bb26&point=fb4934&area=true&hide_border=true" alt="Activity Graph" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WioN780/WioN780/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WioN780/WioN780/output/github-contribution-grid-snake.svg" />
+      <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/WioN780/WioN780/output/github-contribution-grid-snake.svg" />
+    </picture>
   </a>
 </p>
 
